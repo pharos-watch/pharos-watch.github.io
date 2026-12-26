@@ -56,6 +56,17 @@ From Open-Meteo by default. You can also pick ČHMÚ ALADIN, Yr / MET Norway, Ga
 - MARQ: MARQ (Gen 2), MARQ (Gen 3)
 - Golf, dive, flight and more: Approach S50, S70 and S72, Descent G2 and Mk3, D2 Air X10, D2 Air X15, D2 Mach 1, Mach 1 Pro, Mach 2 and Mach 2 Pro, tactix 7 and 8, quatix 7, 8 and 8 Pro
 
+## Setup guides
+
+- [Make Pharos switch to Dark at sunset](https://pharos-watch.github.io/guide-face.html)
+- [Use Pharos Weather with your current Garmin watch face](https://pharos-watch.github.io/guide-weather.html)
+- [How far ahead does Pharos Hub show rain?](https://pharos-watch.github.io/guide-hub.html)
+- [Set your six cities in Pharos Time on Garmin](https://pharos-watch.github.io/guide-time.html)
+- [Your first week with Pharos Fit on Garmin](https://pharos-watch.github.io/guide-fit.html)
+- [Save a short read in Pharos Mind](https://pharos-watch.github.io/guide-mind.html)
+- [Add Pharos Move to a Garmin activity](https://pharos-watch.github.io/guide-move.html)
+- [Your first session with Pharos Workout](https://pharos-watch.github.io/guide-workout.html)
+
 ## Pages
 
 - [All products](https://pharos-watch.github.io/)
