@@ -1,14 +1,14 @@
 # Pharos for Garmin
 
-> Pharos is a free watch face for round Garmin watches, with seven free companion products: six watch apps and a data field. No ads, no account, no tracking. Made by one independent developer in Czechia, first released in November 2026. Pharos is not made by Garmin.
+> Pharos makes free products for round Garmin watches: four watch faces, six watch apps and four data fields. The main one is the Pharos watch face. No ads, no account, no tracking. Made by one independent developer in Czechia, first released in November 2026. Pharos is not made by Garmin.
 
 Pharos for Garmin is not related to other products or companies named Pharos.
 
 Key facts:
 
 - Price: free on the Garmin Connect IQ Store ("free for now"). No ads, no account, no tracking.
-- Watches: 70 round Garmin models. All eight products support the same list, which is on https://pharos-watch.github.io/face.html#watches
-- Battery: the face updates once a minute; seconds only when you look. On AMOLED, always-on lights under 7 % of the pixels. Weather, Time and Mind do no background work when closed. Fit and Hub wake briefly every 30 minutes (solar watches) or 3 hours (others) to keep the fitness log.
+- Watches: 70 round Garmin models. All fourteen products support the same list, which is on https://pharos-watch.github.io/face.html#watches
+- Battery: the main face updates once a minute; seconds only when you look. On AMOLED, always-on lights under 7 % of the pixels. Weather, Time and Mind do no background work when closed. Fit and Hub wake briefly every 30 minutes (solar watches) or 3 hours (others) to keep the fitness log.
 - Weather sources: Open-Meteo (default), ČHMÚ ALADIN, Yr / MET Norway, OpenWeatherMap (own key, adds official warnings) or Garmin.
 - Privacy: location is rounded before it is sent, and only where a feature needs it.
 - Language on the watch: English.
@@ -23,6 +23,12 @@ Key facts:
 - [Pharos Mind](https://pharos-watch.github.io/mind.html): quotes, ideas, history and a riddle on the wrist. [Connect IQ Store](https://apps.garmin.com/apps/66bad91b-751a-471e-9c0f-2fbdbb5c69bf)
 - [Pharos Move](https://pharos-watch.github.io/move.html): a data field for Garmin Run, Walk and Hike: one extra screen with pace, heart rate, ascent and time to sunset. [Connect IQ Store](https://apps.garmin.com/apps/d7b27b99-4b37-4518-88cc-6bf61d295301)
 - [Pharos Workout](https://pharos-watch.github.io/workout.html): counts push-ups, burpees and other supported reps, lets you fix the count and saves the session as a HIIT activity. [Connect IQ Store](https://apps.garmin.com/apps/1f7e88c0-2a09-4bb8-ab93-320632b14a21)
+- [Pharos Zones](https://pharos-watch.github.io/zones.html): time in each heart rate zone, live, with a target to reach. [Connect IQ Store](https://apps.garmin.com/apps/548f0722-a8d2-487b-af23-d6f74c456af9)
+- [Pharos Ride](https://pharos-watch.github.io/ride.html): the whole ride on one screen inside Garmin's Bike activities, fitted to the sensors you have. [Connect IQ Store](https://apps.garmin.com/apps/74cec24b-e045-4078-9e36-cc9222f732ee)
+- [Pharos Gym](https://pharos-watch.github.io/gym.html): sets, rest and heart rate in Garmin's Strength activity, with a sign when you are ready for the next set. [Connect IQ Store](https://apps.garmin.com/apps/5a0ec43e-777b-404d-8c18-76acfd150978)
+- [Pharos Big](https://pharos-watch.github.io/big.html): very large numbers: the time, four fields, weather and date. [Connect IQ Store](https://apps.garmin.com/apps/16813dbb-176d-49bc-b850-d784653d455d)
+- [Pharos Trend](https://pharos-watch.github.io/trend.html): heart rate, Body Battery and stress as curves over the same 24 hours. [Connect IQ Store](https://apps.garmin.com/apps/c720cc18-b7a5-4e98-9cca-e9561fd2b3dc)
+- [Pharos World](https://pharos-watch.github.io/world.html): four cities under a big local time, and a map with live day and night. [Connect IQ Store](https://apps.garmin.com/apps/5e196558-109c-433b-993b-b51bd545c71a)
 
 ## FAQ
 

@@ -1,6 +1,6 @@
 # Pharos for Garmin
 
-The website of Pharos: a free watch face, watch apps and a data field for 70 round Garmin watches. No ads, no account, no tracking.
+The website of Pharos: free watch faces, watch apps and data fields for 70 round Garmin watches. No ads, no account, no tracking.
 
 **Website:** https://pharos-watch.github.io/
 
@@ -14,6 +14,12 @@ The website of Pharos: a free watch face, watch apps and a data field for 70 rou
 | [Pharos Mind](https://pharos-watch.github.io/mind.html) | Watch app | [Connect IQ](https://apps.garmin.com/apps/66bad91b-751a-471e-9c0f-2fbdbb5c69bf) |
 | [Pharos Move](https://pharos-watch.github.io/move.html) | Data field | [Connect IQ](https://apps.garmin.com/apps/d7b27b99-4b37-4518-88cc-6bf61d295301) |
 | [Pharos Workout](https://pharos-watch.github.io/workout.html) | Watch app | [Connect IQ](https://apps.garmin.com/apps/1f7e88c0-2a09-4bb8-ab93-320632b14a21) |
+| [Pharos Zones](https://pharos-watch.github.io/zones.html) | Data field | [Connect IQ](https://apps.garmin.com/apps/548f0722-a8d2-487b-af23-d6f74c456af9) |
+| [Pharos Ride](https://pharos-watch.github.io/ride.html) | Data field | [Connect IQ](https://apps.garmin.com/apps/74cec24b-e045-4078-9e36-cc9222f732ee) |
+| [Pharos Gym](https://pharos-watch.github.io/gym.html) | Data field | [Connect IQ](https://apps.garmin.com/apps/5a0ec43e-777b-404d-8c18-76acfd150978) |
+| [Pharos Big](https://pharos-watch.github.io/big.html) | Watch face | [Connect IQ](https://apps.garmin.com/apps/16813dbb-176d-49bc-b850-d784653d455d) |
+| [Pharos Trend](https://pharos-watch.github.io/trend.html) | Watch face | [Connect IQ](https://apps.garmin.com/apps/c720cc18-b7a5-4e98-9cca-e9561fd2b3dc) |
+| [Pharos World](https://pharos-watch.github.io/world.html) | Watch face | [Connect IQ](https://apps.garmin.com/apps/5e196558-109c-433b-993b-b51bd545c71a) |
 
 [Supported watches](https://pharos-watch.github.io/face.html#watches) · [Press images and facts](https://pharos-watch.github.io/press.html) · [Privacy](https://pharos-watch.github.io/privacy.html) · [llms.txt](https://pharos-watch.github.io/llms.txt)
 
